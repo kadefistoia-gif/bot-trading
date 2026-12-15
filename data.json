@@ -45434,5 +45434,21 @@
     "evento": "tp",
     "precio": 62275,
     "cantidad": 1
+  },
+  {
+    "time": "2026-12-15 02:33:11.761578",
+    "bot_id": "bot_v1",
+    "activo": "BTC",
+    "evento": "tp",
+    "precio": 69405,
+    "cantidad": 1
+  },
+  {
+    "time": "2026-12-15 02:33:11.807891",
+    "bot_id": "bot_v2",
+    "activo": "BTC",
+    "evento": "partial_tp",
+    "precio": 63769,
+    "cantidad": 1
   }
 ]
