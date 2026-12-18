@@ -45594,5 +45594,21 @@
     "evento": "sl",
     "precio": 64015,
     "cantidad": 1
+  },
+  {
+    "time": "2026-12-18 07:55:11.354180",
+    "bot_id": "bot_v1",
+    "activo": "BTC",
+    "evento": "sl",
+    "precio": 62831,
+    "cantidad": 1
+  },
+  {
+    "time": "2026-12-18 07:55:11.409182",
+    "bot_id": "bot_v2",
+    "activo": "BTC",
+    "evento": "entry",
+    "precio": 60819,
+    "cantidad": 1
   }
 ]
