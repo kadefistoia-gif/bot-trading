@@ -45866,5 +45866,21 @@
     "evento": "entry",
     "precio": 69320,
     "cantidad": 1
+  },
+  {
+    "time": "2026-12-21 17:12:13.116354",
+    "bot_id": "bot_v1",
+    "activo": "BTC",
+    "evento": "entry",
+    "precio": 69451,
+    "cantidad": 1
+  },
+  {
+    "time": "2026-12-21 17:12:13.195553",
+    "bot_id": "bot_v2",
+    "activo": "BTC",
+    "evento": "entry",
+    "precio": 66144,
+    "cantidad": 1
   }
 ]
