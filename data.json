@@ -46186,5 +46186,21 @@
     "evento": "partial_tp",
     "precio": 66919,
     "cantidad": 1
+  },
+  {
+    "time": "2026-12-26 14:24:50.895031",
+    "bot_id": "bot_v1",
+    "activo": "BTC",
+    "evento": "sl",
+    "precio": 69799,
+    "cantidad": 1
+  },
+  {
+    "time": "2026-12-26 14:24:51.044347",
+    "bot_id": "bot_v2",
+    "activo": "BTC",
+    "evento": "entry",
+    "precio": 66886,
+    "cantidad": 1
   }
 ]
