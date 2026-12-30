@@ -46410,5 +46410,21 @@
     "evento": "entry",
     "precio": 68790,
     "cantidad": 1
+  },
+  {
+    "time": "2026-12-30 01:40:22.912877",
+    "bot_id": "bot_v1",
+    "activo": "BTC",
+    "evento": "partial_tp",
+    "precio": 64363,
+    "cantidad": 1
+  },
+  {
+    "time": "2026-12-30 01:40:22.967605",
+    "bot_id": "bot_v2",
+    "activo": "BTC",
+    "evento": "partial_tp",
+    "precio": 63703,
+    "cantidad": 1
   }
 ]
